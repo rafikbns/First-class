@@ -1,0 +1,112 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/food_house.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Playwrite+AU+SA+Guides&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>food house</h1>
+        <nav> 
+            <ul>
+                 <li><a href="">home</a></li>
+                 <li><a href="">our menu</a></li>
+                 <li><a href="">order pizza</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+<section id="house" style="color: green;">
+    <h1>Welcome to food house</h1>
+    <p>Enjoy delicious meals made with love!</p>
+
+</section>
+<section id="menu">
+    <h1>our menu</h1>
+    <div class="box">
+        <img src="../image/image2.png" alt="">
+        <h2>Pizza</h2>
+        <p>Deliciuous cheese pizza</p>
+        <p id="price">1200DA</p>
+
+    </div>
+    <div class="box">
+     <img src="../image/image4.png" alt="">
+        <h2>Burger</h2>
+        <p>fresh and tasty burger</p>
+        <p id="price">800DA</p>
+    </div>
+    <div class="box">
+       <img src="../image/image5.png" alt="">
+        <h2>Salad</h2>
+        <p>healthy tresh salad</p>
+        <p id="price">600DA</p>
+    </div>
+</section>
+<section id="top">
+    <h1>Build your own pizza 🍕</h1>
+    <p>choose your favorite ingredients and creat your perfect pizza</p>
+    <form action="" id="info">
+        <label for="your_name" class="info_label">your name</label>
+        <input type="text" id="your_name" placeholder="enter your name" class="info">
+        <label for="your email" class="info_label">your email</label>
+        <input type="email" id="your email" placeholder="enter your email" class="info">
+        <h4>choose your pizza size</h4>
+        <input type="radio" name="pizzatype">
+        <label for="">small</label>
+        <input type="radio" name="pizzatype">
+        <label for="">meduim</label>
+        <input type="radio" name="pizzatype">
+        <label for="">large</label>
+         <label for="" id="crust">choose your crust</label>
+        <select name="" >
+            <option value="" disabled selected>select your crust</option>
+            <option value="">thin crust</option>
+            <option value="">thick crust</option>
+            <option value="">cheese stuffed crust</option>
+        </select>  
+        <label for="" id="ingredient">choose your ingredient</label>
+        <div  >
+            <input type="checkbox" id="green pepper" >
+            <label for="green pepper" class="ingredient">green pepper</label>
+            <input type="checkbox" id="chicken" class="ing">
+            <label for="chicken" class="ingredient" >chicken</label>
+            <input type="checkbox" id="pepperoni" class="ing">
+            <label for="pepperoni" class="ingredient">pepperoni</label>
+        </div>
+            <input type="checkbox" id="extra cheese" >
+            <label for="extra cheese" class="ingredient">extra cheese</label>
+            <input type="checkbox" id="mushrooms" class="ing">
+            <label for="mushrooms" class="ingredient">mushrooms</label>
+            <input type="checkbox" id="olives" class="ing">
+            <label for="olives" class="ingredient">olives</label>
+         
+           
+            <label id="sauce" class="saucee">choose your sauce</label>
+         <select name="" id="">
+            <option value="" disabled selected>select your sauce</option>
+            <option value="">mayo sauce</option>
+            <option value="">hot sauce</option>
+            <option value="">ketchep sauce</option>
+            <option value="">algerien sauce</option>
+            <option value="">samaurai sauce</option>
+         </select>
+    
+         <label for="" class="saucee">additional instructions</label>
+            <textarea name="" placeholder="any special requests?" cols="55" rows="5"></textarea>
+            <button>Place my order</button>
+    </form>
+
+</section>
+
+    </main>
+    <footer>
+            <p>Created by rafik © 2026</p>
+    </footer>
+</body>
+</html>

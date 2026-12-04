@@ -1,0 +1,145 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: green;
+    text-align: center;
+    color: white;
+}
+header h1{
+    font-family: "Playwrite AU SA Guides", sans-serif;
+    margin: 0;
+}
+ul{
+    list-style: none;
+    padding: 0;
+     margin: 50px 0 0 0;
+  
+}
+li{
+    display: inline-block;
+    width:100;
+    height: 50;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#house{
+    background-image: url("../image/image3.png") ;
+    height: 60vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px;
+
+}
+#house h1{
+     margin: 0;
+     background-color: white;
+     padding: 5px;
+}
+#house p{
+    display: inline-block;
+background-color: white;
+width: 250px;
+height: 20px;
+padding: 15px;
+margin: 50px;
+}
+#menu{
+    background-color: wheat;
+    margin: 0;
+    text-align: center;
+}
+.box{
+    text-align: center;
+    width: 200px;
+    background-color: white;
+    padding: 15px;
+    display: inline-block;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px gray
+}
+#price{
+    color:red;
+}
+.box img{
+ width: 94%;
+ height: 125px;
+
+}
+#top{
+    text-align: center;
+    background-color: rgb(160, 228, 205);
+}
+
+#info{
+    width: 30%;
+    background-color: white;
+    display: inline-block;
+    text-align: left;
+    padding: 20px;
+    border-radius: 15px;
+
+
+}
+.info_label, .info{
+    display: inline-block;
+    margin-bottom: 10px;
+}
+   
+.info{
+    width: 100%;
+    padding: 5px;
+   
+}
+#crust{
+    display: block;
+    /* margin-top: 20px;
+    margin-bottom: 10px; */
+    margin-block: 20px 10px;
+}
+select{
+    display: block;
+      padding: 5px;
+    width:100%;
+
+}
+.ingredient{
+   margin-inline:9px;
+}
+.ing{
+margin-left: 35px;
+}
+
+#ingredient{
+    display: block;
+    margin-block: 10px;
+}
+textarea{
+    resize: none;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: green;
+    color: white;
+    border:none;
+    margin-top: 20px;
+}
+.saucee{
+    display: inline-block;
+    margin-block: 10px;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    font-size: 20px;
+}

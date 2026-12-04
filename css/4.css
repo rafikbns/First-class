@@ -1,0 +1,68 @@
+body{
+    background-color: beige
+}
+#top1{
+    background-color: green;
+
+}
+#card{
+    background-color: white;
+    border: 1px solid black;
+    /* border-style: solid;
+    border-color:black; */
+}
+#cat{
+    border: 1px solid rgb(2, 56, 2);
+    height:200px;
+}
+#chat{
+    color: rgb(3, 104, 3);
+}
+#char ul{
+    background-color: bisque;
+    box-shadow: 5px 8px 10px;
+}
+button{
+    background-color: rgb(2, 66, 2);
+    border-radius: 15px;
+    color: white;
+
+}
+footer{
+    background-color: black;
+    color: white;
+}
+#sect4{
+    height: 100vh;
+    background-image: url("../image/image2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family:  "Agrave Pro", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ul{
+    list-style: none;
+    text-transform: capitalize;
+}
+p{
+    line-height: 30px;
+
+}
+#menu{
+    color: yellow;
+    text-transform: uppercase;
+}
+button:hover{
+    /* background-color: red;
+    color: black;
+    cursor: wait; */
+
+}
+input:focus::placeholder{
+    color: aqua;
+    text-transform: uppercase;
+
+}
+input[type="text"]::placeholder{
+    color: orange;
+}
